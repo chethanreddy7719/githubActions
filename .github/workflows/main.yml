@@ -1,8 +1,14 @@
-name: Demo
-on: workflow_dispatch
+name: Demo Workflow
+
+on:
+  push:
+    branches:
+      - main
+
 jobs:
-  this-is-my-first-job:
-  runs-on: ubuntu-latest
-  steps: 
-      - run: echo "Welcome to github actions"
+  demo-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - run: echo "Checkout Repository"
   
